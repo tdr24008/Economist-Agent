@@ -1,5 +1,7 @@
 # Economist Agent 📈🏦💰
 
+DEMO LINK HERE - https://youtu.be/N-81Gqv1P78
+
 An interactive **economist research assistant** built with **Streamlit** and **Autogen AgentChat**, running locally for maximum data security.  
 
 The system combines multiple agents:
